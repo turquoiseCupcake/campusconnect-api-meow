@@ -2,6 +2,7 @@
 
 use App\Http\Middleware\EnsureIsAdmin;
 use App\Http\Middleware\EnsureIsFaculty;
+use App\Http\Controllers\Api\StudentController;
 use App\Http\Controllers\Api\V1\AnnouncementController;
 use App\Http\Controllers\Api\V1\AuthController;
 use App\Http\Controllers\Api\V1\ChatbotController;
@@ -40,8 +41,14 @@ Route::prefix('v1/auth')->middleware('auth:sanctum')->group(function () {
     Route::put('/profile',     [AuthController::class, 'updateProfile']);
 });
 
+// ── Students (Module 15) ─────────────────────────────────────────────────
+Route::middleware('auth:sanctum')->group(function () {
+    Route::apiResource('students', StudentController::class);
+});
+
 // ── All other protected routes ───────────────────────────────────────────
 Route::prefix('v1')->middleware('auth:sanctum')->group(function () {
+    Route::apiResource('students', StudentController::class)->names('v1.students');
 
     // ── READ-ONLY — all authenticated users ───────────────────────
     Route::get('announcements',             [AnnouncementController::class, 'index']);

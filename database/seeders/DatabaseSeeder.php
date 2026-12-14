@@ -22,6 +22,7 @@ public function run(): void {
         EventSeeder::class, 
         ScheduleSeeder::class, 
         NotificationSeeder::class, 
+        StudentSeeder::class,
     ]); 
 } 
 }
