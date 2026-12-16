@@ -16,7 +16,7 @@ class Schedule extends Model {
     protected $casts = ["units" => "integer"]; 
     public function user() { return $this->belongsTo(User::class); } 
     public function scopeCurrentSemester($query) { 
-        return $query->where("school_year","2025-2026") 
+        return $query->where("school_year","2026-2027") 
                      ->where("semester","1st"); 
     } 
     public function scopeForDay($query, string $day) { 

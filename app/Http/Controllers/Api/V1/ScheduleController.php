@@ -51,7 +51,7 @@ class ScheduleController extends Controller
             'summary' => [
                 'total_subjects' => $unique->count(),
                 'total_units'    => $unique->sum('units'),
-                'school_year'    => '2025-2026',
+                'school_year'    => '2026-2027',
                 'semester'       => '1st',
             ],
         ], 'Schedule retrieved.');

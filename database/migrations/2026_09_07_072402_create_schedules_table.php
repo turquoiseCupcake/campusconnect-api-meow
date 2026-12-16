@@ -25,7 +25,7 @@ return new class extends Migration
             $table->enum("type", ["Lecture","Laboratory","Lecture/Laboratory"]) 
                 ->default("Lecture"); 
             $table->string("semester", 20)->default("1st"); 
-            $table->string("school_year", 20)->default("2025-2026"); 
+            $table->string("school_year", 20)->default("2026-2027"); 
             $table->timestamps(); 
             $table->index(["user_id","day"]); 
             $table->index(["user_id","school_year","semester"]); 

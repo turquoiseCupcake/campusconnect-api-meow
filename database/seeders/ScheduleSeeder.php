@@ -31,7 +31,7 @@ class ScheduleSeeder extends Seeder
                  "instructor"=>$instr,"room"=>$room,"day"=>$day,
                  "time_start"=>$start,"time_end"=>$end,"type"=>$type,
                  "units"=>$units,"section"=>$sec,
-                 "semester"=>"1st","school_year"=>"2025-2026"]
+                 "semester"=>"1st","school_year"=>"2026-2027"]
             );
         }
         $this->command->info("Schedules seeded (7 class slots).");
